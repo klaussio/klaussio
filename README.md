@@ -1,26 +1,36 @@
 <h1 align="center">👨🏼‍💻 Klaussio | Full Stack Developer</h1>
 
 <p align="center">
-  <b>Desenvolvedor Full Stack com 4+ anos de experiência</b><br>
-  Especialista em aplicações modernas, escaláveis e performáticas
+  <b>Desenvolvedor Full Stack especializado em soluções modernas e escaláveis</b><br>
+  Focado na construção de aplicações performáticas, robustas e de alta qualidade
 </p>
 
 ---
 
-## 🚀 Sobre mim
+## 🚀 Sobre Mim
+
+<div align="center">
 
 <table>
 <tr>
-<td>
+<td align="center">
 
-💼 Desenvolvedor Full Stack com mais de <b>4 anos de experiência</b><br>
-🎯 Atuação completa em <b>Front-end, Back-end e Banco de Dados</b><br>
-⚡ Foco em <b>performance, escalabilidade e boas práticas</b><br>
-📚 Sempre evoluindo com novas tecnologias
+<h3>
+  <span style="color:#00F7FF;">💻 Desenvolvedor Full Stack</span>
+</h3>
+
+Especialista na construção de aplicações modernas, escaláveis e performáticas.<br><br>
+
+⚙️ <b>Atuação completa em Front-end, Back-end e Banco de Dados</b><br>
+🚀 <b>Foco em Performance, Escalabilidade e Arquitetura Limpa</b><br>
+🧠 <b>Apaixonado por Boas Práticas e Código de Alta Qualidade</b><br>
+📚 <b>Evolução Contínua com Novas Tecnologias</b>
 
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
