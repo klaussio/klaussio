@@ -1,4 +1,4 @@
-<h1 align="center">👨🏼‍💻 Klaussio | Full Stack Developer</h1>
+<h1 align="center">👨🏼‍💻 Klaussio Brunow | Full Stack Developer</h1>
 
 <p align="center">
   <b>Desenvolvedor Full Stack especializado em soluções modernas e escaláveis</b><br>
