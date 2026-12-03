@@ -58,7 +58,8 @@ A platform for NFS-e, the Brazilian municipal electronic service invoice, used b
 
 A full stack web application of high complexity and high responsibility: integration with tax services, complex business rules, a Spring Boot back end and a Vue.js front end.
 
-- I implement service tax (ISS), withholding and tax substitution rules in Java, Spring Boot and JSF, applied per city on the same multi-tenant codebase, and build REST APIs and integrations for invoice issuing and tax calculation.
+- I implement service tax (ISS), withholding and tax substitution rules in Java and Spring Boot, applied per city on the same multi-tenant codebase, and build REST APIs and integrations for invoice issuing and tax calculation.
+- I build the platform’s screens in Vue.js.
 - I built an asynchronous job with Spring Batch and Quartz Scheduler that exports 10,000+ invoices at a time, compressed into a single file, and notifies the user when it is ready.
 - I model and tune SQL queries in PostgreSQL and fix production data directly in each client's database.
 - I work on the migration from Java 8 and Spring Boot 2 to Java 21 and Spring Boot 3.
@@ -95,7 +96,7 @@ Aberto a vagas remotas no Brasil e na Europa, em CLT, PJ ou contractor, e a real
 
 Sou desenvolvedor full stack e tecnólogo em Análise e Desenvolvimento de Sistemas pela FAESA (2026). Entrei na EL Produções de Software em janeiro de 2022 como estagiário, ainda no ensino médio, e já trabalhava full stack no primeiro dia.
 
-Hoje faço parte de um time de 4 desenvolvedores e 1 QA que desenvolve e mantém uma plataforma de NFS-e usada por mais de 100 prefeituras. Ali passo por todas as camadas: modelo dados em PostgreSQL, escrevo regras em Java e Spring Boot, desenho APIs REST, construo telas e relatórios e reviso o código do time, porque sistema em produção não perdoa atalho.
+Hoje faço parte de um time de 4 desenvolvedores e 1 QA que desenvolve e mantém uma plataforma de NFS-e usada por mais de 100 prefeituras. Ali passo por todas as camadas: modelo dados em PostgreSQL, escrevo regras em Java e Spring Boot, desenho APIs REST, construo telas em Vue.js, faço relatórios e reviso o código do time, porque sistema em produção não perdoa atalho.
 
 **Especialista na construção de aplicações modernas, escaláveis e performáticas.**
 
@@ -127,13 +128,13 @@ Uma plataforma de Nota Fiscal de Serviços Eletrônica usada por mais de 100 mun
 
 | Camada | O que eu desenvolvi |
 |---|---|
-| **Back-end e regras** | Regras de ISS, retenção na fonte e substituição tributária em Java, Spring Boot e JSF, aplicadas por município na mesma base multi-tenant. APIs REST e integrações para emissão de notas e cálculo de tributos. Migração de Java 8 e Spring Boot 2 para Java 21 e Spring Boot 3. |
+| **Back-end e regras** | Regras de ISS, retenção na fonte e substituição tributária em Java e Spring Boot, aplicadas por município na mesma base multi-tenant. APIs REST e integrações para emissão de notas e cálculo de tributos. Migração de Java 8 e Spring Boot 2 para Java 21 e Spring Boot 3. |
 | **Processamento em lote** | Rotina assíncrona com Spring Batch e Quartz Scheduler que exporta mais de 10 mil notas por vez, compactadas num único arquivo, e avisa o usuário quando fica pronto. |
 | **Banco de dados** | Modelagem e otimização de consultas SQL no PostgreSQL. Correção de dados de produção (notas fiscais, guias DAM e declarações) direto na base de cada cliente. |
-| **Interface e relatórios** | Ainda no estágio, entreguei de ponta a ponta o cadastro e a gestão de obras vinculadas às notas, implantado para uma capital estadual. Relatórios de declarações e notas com JasperReports. |
+| **Interface e relatórios** | Construo as telas da plataforma em Vue.js. Ainda no estágio, entreguei de ponta a ponta o cadastro e a gestão de obras vinculadas às notas, implantado para uma capital estadual. Relatórios de declarações e notas com JasperReports. |
 | **Qualidade e time** | Reviso o código dos outros desenvolvedores, defino protocolos de teste com o QA e escrevo testes com JUnit 5 e Mockito. |
 
-`Java 21` `Spring Boot 3` `JSF` `Spring Batch` `Quartz Scheduler` `JasperReports` `PostgreSQL` `JUnit 5` `Mockito` `APIs RESTful`
+`Java 21` `Spring Boot 3` `Vue.js` `PostgreSQL` `Spring Batch` `Quartz Scheduler` `JasperReports` `JUnit 5` `Mockito` `APIs RESTful`
 
 **Por que isso conta em Portugal e na UE:** com o pacote ViDA, a fatura eletrônica nas vendas entre empresas de países diferentes da UE passa a ser obrigatória em julho de 2030. Eu já trabalho com fatura eletrônica em escala governamental.
 
