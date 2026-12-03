@@ -3,6 +3,11 @@
 </a>
 
 <p align="center">
+  <b>Desenvolvedor Full Stack especializado em soluções modernas e escaláveis</b><br>
+  Focado na construção de aplicações performáticas, robustas e de alta qualidade
+</p>
+
+<p align="center">
   <a href="https://klaussio-brunow.vercel.app"><img src="assets/btn-portfolio.svg" height="42" alt="Portfólio: klaussio-brunow.vercel.app"></a>
   <a href="https://www.linkedin.com/in/klaussio-brunow-carvalho/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn: in/klaussio-brunow-carvalho"></a>
   <a href="mailto:kausinhobrunow@gmail.com"><img src="assets/btn-email.svg" height="42" alt="E-mail: kausinhobrunow@gmail.com"></a>
@@ -20,7 +25,7 @@
 
 **Full stack developer. From the first byte to the last click, I own it.**
 
-You bring the problem. I ship the working system, end to end. Almost 5 years in production, today on a system used by more than 100 city governments.
+Specialised in modern, scalable solutions and focused on building fast, robust, high-quality applications. You bring the problem. I ship the working system, end to end. Almost 5 years in production, today on a system used by more than 100 city governments.
 
 Open to remote roles in Brazil and Europe, as an employee in Brazil, a remote contractor, or through relocation with a sponsored visa. Based in Viana, Brazil (UTC-3), which gives 4 to 6 hours of overlap with Lisbon, Madrid, Paris or Berlin. Portuguese (native) and English (intermediate, B1/B2).
 
@@ -31,9 +36,27 @@ Open to remote roles in Brazil and Europe, as an employee in Brazil, a remote co
 - **100+ cities** use the system I help build, from a state capital to mid-sized towns.
 - **10M+ invoices a month** go through it, with different rules in each city.
 
+### About me
+
+- Full ownership of front end, back end and databases
+- Focus on performance, scalability and clean architecture
+- Passionate about good practices and high-quality code
+- Always learning new technologies
+
+### Specialities
+
+- **RESTful APIs:** scalable, secure APIs
+- **Integration:** communication between systems and microservices
+- **Databases:** SQL modelling and optimisation
+- **Interfaces:** modern, responsive UI
+- **Performance:** optimisation and efficiency
+- **Full stack:** front end and back end, fully integrated
+
 ### Main project: multi-tenant NFS-e platform
 
 A platform for NFS-e, the Brazilian municipal electronic service invoice, used by more than 100 cities with over 10 million invoices a month on one codebase. Each city has its own tax rates, withholding rules and exceptions, and a wrong rule means tax calculated wrong. A proprietary project, shown without code or client names.
+
+A full stack web application of high complexity and high responsibility: integration with tax services, complex business rules, a Spring Boot back end and a Vue.js front end.
 
 - I implement service tax (ISS), withholding and tax substitution rules in Java, Spring Boot and JSF, applied per city on the same multi-tenant codebase, and build REST APIs and integrations for invoice issuing and tax calculation.
 - I built an asynchronous job with Spring Batch and Quartz Scheduler that exports 10,000+ invoices at a time, compressed into a single file, and notifies the user when it is ready.
@@ -42,6 +65,8 @@ A platform for NFS-e, the Brazilian municipal electronic service invoice, used b
 - I review the other developers' code (a team of 4 developers and 1 QA), define test protocols with QA and write tests with JUnit 5 and Mockito.
 
 **Why this matters in Portugal and the EU:** under the ViDA package, e-invoicing becomes mandatory for B2B sales between EU countries in July 2030. I already work on e-invoicing at government scale.
+
+I also build **dashboards** (data visualisation), **web apps** (full stack applications), **APIs** (Spring Boot) and **SPAs** (Vue.js).
 
 ### Personal projects
 
@@ -54,6 +79,8 @@ A platform for NFS-e, the Brazilian municipal electronic service invoice, used b
 
 Java 21 with Spring Boot 3, PostgreSQL and Vue.js 3 are where I have the most time in production. I use Claude Code, Cursor, GitHub Copilot, ChatGPT and Gemini for coding, and integrate AI models through APIs into automations and features. AI speeds me up. The review stays mine: every piece of generated code goes through my review and tests before it reaches production.
 
+*"Clean code is not a luxury, it is a responsibility."* Building smart solutions every day.
+
 **[Full portfolio in English](https://klaussio-brunow.vercel.app/?lang=en)** · **[Resume (PDF)](https://klaussio-brunow.vercel.app/assets/Klaussio-Brunow-Carvalho-CV-EN.pdf)** · **[LinkedIn](https://www.linkedin.com/in/klaussio-brunow-carvalho/)**
 
 </details>
@@ -64,17 +91,39 @@ Java 21 with Spring Boot 3, PostgreSQL and Vue.js 3 are where I have the most ti
 
 Aberto a vagas remotas no Brasil e na Europa, em CLT, PJ ou contractor, e a realocação com visto patrocinado. Moro em Viana, no Espírito Santo (UTC-3). Português nativo e inglês intermediário (B1/B2).
 
-## `02` Sobre
+## `02` Sobre mim
 
 Sou desenvolvedor full stack e tecnólogo em Análise e Desenvolvimento de Sistemas pela FAESA (2026). Entrei na EL Produções de Software em janeiro de 2022 como estagiário, ainda no ensino médio, e já trabalhava full stack no primeiro dia.
 
 Hoje faço parte de um time de 4 desenvolvedores e 1 QA que desenvolve e mantém uma plataforma de NFS-e usada por mais de 100 prefeituras. Ali passo por todas as camadas: modelo dados em PostgreSQL, escrevo regras em Java e Spring Boot, desenho APIs REST, construo telas e relatórios e reviso o código do time, porque sistema em produção não perdoa atalho.
 
-## `03` Projeto principal: plataforma de NFS-e multi-tenant
+**Especialista na construção de aplicações modernas, escaláveis e performáticas.**
+
+- Atuação completa em Front-end, Back-end e Banco de Dados
+- Foco em Performance, Escalabilidade e Arquitetura Limpa
+- Apaixonado por Boas Práticas e Código de Alta Qualidade
+- Evolução Contínua com Novas Tecnologias
+
+## `03` Especialidades
+
+<img src="assets/especialidades.svg" width="100%" alt="Especialidades. APIs RESTful: desenvolvimento de APIs escaláveis e seguras. Integração: comunicação entre sistemas e microsserviços. Banco de Dados: modelagem e otimização SQL. Interfaces: UI moderna e responsiva. Performance: otimização e eficiência. Full Stack: integração completa front + back.">
+
+## `04` Projetos em destaque
+
+### Projeto principal: plataforma de NFS-e multi-tenant
+
+**Sistema de Notas Fiscais Eletrônicas (NFS-e) - WEB.** Aplicação completa desenvolvida como Full Stack.
 
 Uma plataforma de Nota Fiscal de Serviços Eletrônica usada por mais de 100 municípios, de uma capital estadual a cidades médias, com mais de 10 milhões de notas por mês na mesma base de código. Cada prefeitura tem alíquotas, regras de retenção e exceções próprias, e uma regra errada vira imposto calculado errado.
 
 > Projeto proprietário, mostrado sem código e sem nomes de clientes.
+
+- Integração com serviços fiscais
+- Regras complexas de negócio
+- Backend com Spring Boot
+- Frontend com Vue.js
+
+**Projeto de alta complexidade e alta responsabilidade.** Camada por camada:
 
 | Camada | O que eu desenvolvi |
 |---|---|
@@ -88,7 +137,11 @@ Uma plataforma de Nota Fiscal de Serviços Eletrônica usada por mais de 100 mun
 
 **Por que isso conta em Portugal e na UE:** com o pacote ViDA, a fatura eletrônica nas vendas entre empresas de países diferentes da UE passa a ser obrigatória em julho de 2030. Eu já trabalho com fatura eletrônica em escala governamental.
 
-## `04` Projetos pessoais
+### Também construo
+
+<img src="assets/tipos-de-projeto.svg" width="100%" alt="Também construo. Dashboards: visualização de dados. Web Apps: aplicações Full Stack. APIs: Spring Boot. SPAs: Vue.js.">
+
+### Projetos pessoais
 
 <a href="https://github.com/klaussio/brunow-digital"><img src="assets/brunow-digital-portal.jpg" width="49%" alt="Brunow Digital: página inicial do portal"></a>
 <a href="https://github.com/klaussio/brunow-digital"><img src="assets/brunow-digital-painel.jpg" width="49%" alt="Brunow Digital: painel administrativo"></a>
@@ -122,9 +175,9 @@ Site institucional com portal de notícias, feito do zero em PHP 8, sem framewor
   </tr>
 </table>
 
-## `05` Stack, camada por camada
+## `05` Tech Stack, camada por camada
 
-<img src="assets/stack.svg" width="100%" alt="Stack. Interface: Vue.js 3, Composition API, Pinia, Vue Router, JavaScript, HTML5, CSS3 e SCSS, Vite, Chart.js. API e back-end: Java 21, Spring Boot 3, Spring Batch, Quartz, JSF, Node.js, PHP 8, APIs RESTful, microsserviços, MVC. Dados: PostgreSQL, MySQL, SQL Server, modelagem de dados, JasperReports. Práticas: Git, JUnit 5, Mockito, testes automatizados, Clean Code, code review, Scrum, documentação técnica. IA: Claude Code, Cursor, GitHub Copilot, ChatGPT, Gemini, APIs de LLM.">
+<img src="assets/stack.svg" width="100%" alt="Tech Stack. Front-end: Vue.js 3, Composition API, Pinia, Vue Router, JavaScript, HTML5, CSS3 e SCSS, Vite, Chart.js. Back-end e APIs: Java 21, Spring Boot 3, Spring Batch, Quartz, JSF, Node.js, PHP 8, APIs RESTful, microsserviços, MVC. Banco de dados: PostgreSQL, MySQL, SQL Server, modelagem de dados, JasperReports. Tools e práticas: Git, JUnit 5, Mockito, testes automatizados, Clean Code, code review, Scrum, documentação técnica. IA: Claude Code, Cursor, GitHub Copilot, ChatGPT, Gemini, APIs de LLM.">
 
 Java com Spring Boot, PostgreSQL e Vue.js 3 são onde tenho mais tempo em produção. O resto completa o sistema.
 
@@ -137,8 +190,17 @@ Java com Spring Boot, PostgreSQL e Vue.js 3 são onde tenho mais tempo em produ�
 
 **A IA acelera. A revisão continua minha.** Uso Claude Code, Cursor, GitHub Copilot, ChatGPT e Gemini para programar, e integro modelos de IA por API, como OpenAI e Gemini, em automações e funcionalidades. Todo código gerado passa pela minha revisão e por testes antes de chegar à produção.
 
-## `07` Vamos conversar
+## `07` Contato
 
-Mande a vaga ou o projeto com algumas linhas de contexto por [e-mail](mailto:kausinhobrunow@gmail.com), pelo [LinkedIn](https://www.linkedin.com/in/klaussio-brunow-carvalho/) ou pelo [formulário do portfólio](https://klaussio-brunow.vercel.app/#contato).
+**Vamos conversar.** Mande a vaga ou o projeto com algumas linhas de contexto por [e-mail](mailto:kausinhobrunow@gmail.com), pelo [LinkedIn](https://www.linkedin.com/in/klaussio-brunow-carvalho/) ou pelo [formulário do portfólio](https://klaussio-brunow.vercel.app/#contato).
+
+<p align="center">
+  <a href="https://github.com/klaussio"><img src="assets/btn-github.svg" height="42" alt="GitHub: @klaussio"></a>
+  <a href="https://instagram.com/klaussio.brunow"><img src="assets/btn-instagram.svg" height="42" alt="Instagram: @klaussio.brunow"></a>
+</p>
+
+## `08` Filosofia
 
 <p align="center"><i>"Código limpo não é um luxo, é uma responsabilidade."</i></p>
+
+<p align="center">Construindo soluções inteligentes todos os dias</p>
