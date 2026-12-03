@@ -1,11 +1,4 @@
-<a href="https://klaussio-brunow.vercel.app">
-  <img src="assets/header.svg" width="100%" alt="Klaussio Brunow Carvalho, desenvolvedor full stack. Do primeiro dado ao último clique, é comigo. Você traz o problema. Eu entrego o sistema funcionando, ponta a ponta.">
-</a>
-
-<p align="center">
-  <b>Desenvolvedor Full Stack especializado em soluções modernas e escaláveis</b><br>
-  Focado na construção de aplicações performáticas, robustas e de alta qualidade
-</p>
+<a href="https://klaussio-brunow.vercel.app"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/topo-m.webp"><img src="assets/header.svg" width="100%" alt="Klaussio Brunow Carvalho, desenvolvedor full stack. Do primeiro dado ao último clique, é comigo. Você traz o problema. Eu entrego o sistema funcionando, ponta a ponta. Terminal: whoami, Klaussio Brunow Carvalho, desenvolvedor full stack; uptime, quase 5 anos em produção, 100+ prefeituras, 10M+ notas por mês; ./entregar --ponta-a-ponta: dados, regras de negócio, integrações e interface ok; no ar, pode trazer o próximo problema. Desenvolvedor Full Stack especializado em soluções modernas e escaláveis. Focado na construção de aplicações performáticas, robustas e de alta qualidade."></picture></a>
 
 <p align="center">
   <a href="https://klaussio-brunow.vercel.app"><img src="assets/btn-portfolio.svg" height="42" alt="Portfólio: klaussio-brunow.vercel.app"></a>
@@ -86,122 +79,26 @@ Java 21 with Spring Boot 3, PostgreSQL and Vue.js 3 are where I have the most ti
 
 </details>
 
-## `01` Em resumo
-
-<img src="assets/resumo.svg" width="100%" alt="Em produção desde 2022. 3 cargos na mesma empresa: estagiário em 2022, júnior em 2023 e full stack em 2025. Mais de 100 municípios usam o sistema. Mais de 10 milhões de notas fiscais por mês.">
-
-Aberto a vagas remotas no Brasil e na Europa, em CLT, PJ ou contractor, e a realocação com visto patrocinado. Moro em Viana, no Espírito Santo (UTC-3). Português nativo e inglês intermediário (B1/B2).
-
-## `02` Sobre mim
-
-Sou desenvolvedor full stack e tecnólogo em Análise e Desenvolvimento de Sistemas pela FAESA (2026). Entrei na EL Produções de Software em janeiro de 2022 como estagiário, ainda no ensino médio, e já trabalhava full stack no primeiro dia.
-
-Hoje faço parte de um time de 4 desenvolvedores e 1 QA que desenvolve e mantém uma plataforma de NFS-e usada por mais de 100 prefeituras. Ali passo por todas as camadas: modelo dados em PostgreSQL, escrevo regras em Java e Spring Boot, desenho APIs REST, construo telas em Vue.js, faço relatórios e reviso o código do time, porque sistema em produção não perdoa atalho.
-
-**Especialista na construção de aplicações modernas, escaláveis e performáticas.**
-
-- Atuação completa em Front-end, Back-end e Banco de Dados
-- Foco em Performance, Escalabilidade e Arquitetura Limpa
-- Apaixonado por Boas Práticas e Código de Alta Qualidade
-- Evolução Contínua com Novas Tecnologias
-
-## `03` Especialidades
-
-<img src="assets/especialidades.svg" width="100%" alt="Especialidades. APIs RESTful: desenvolvimento de APIs escaláveis e seguras. Integração: comunicação entre sistemas e microsserviços. Banco de Dados: modelagem e otimização SQL. Interfaces: UI moderna e responsiva. Performance: otimização e eficiência. Full Stack: integração completa front + back.">
-
-## `04` Projetos em destaque
-
-### Projeto principal: plataforma de NFS-e multi-tenant
-
-**Sistema de Notas Fiscais Eletrônicas (NFS-e) - WEB.** Aplicação completa desenvolvida como Full Stack.
-
-Uma plataforma de Nota Fiscal de Serviços Eletrônica usada por mais de 100 municípios, de uma capital estadual a cidades médias, com mais de 10 milhões de notas por mês na mesma base de código. Cada prefeitura tem alíquotas, regras de retenção e exceções próprias, e uma regra errada vira imposto calculado errado.
-
-> Projeto proprietário, mostrado sem código e sem nomes de clientes.
-
-- Integração com serviços fiscais
-- Regras complexas de negócio
-- Backend com Spring Boot
-- Frontend com Vue.js
-
-**Projeto de alta complexidade e alta responsabilidade.** Camada por camada:
-
-| Camada | O que eu desenvolvi |
-|---|---|
-| **Back-end e regras** | Regras de ISS, retenção na fonte e substituição tributária em Java e Spring Boot, aplicadas por município na mesma base multi-tenant. APIs REST e integrações para emissão de notas e cálculo de tributos. Migração de Java 8 e Spring Boot 2 para Java 21 e Spring Boot 3. |
-| **Processamento em lote** | Rotina assíncrona com Spring Batch e Quartz Scheduler que exporta mais de 10 mil notas por vez, compactadas num único arquivo, e avisa o usuário quando fica pronto. |
-| **Banco de dados** | Modelagem e otimização de consultas SQL no PostgreSQL. Correção de dados de produção (notas fiscais, guias DAM e declarações) direto na base de cada cliente. |
-| **Interface e relatórios** | Construo as telas da plataforma em Vue.js. Ainda no estágio, entreguei de ponta a ponta o cadastro e a gestão de obras vinculadas às notas, implantado para uma capital estadual. Relatórios de declarações e notas com JasperReports. |
-| **Qualidade e time** | Reviso o código dos outros desenvolvedores, defino protocolos de teste com o QA e escrevo testes com JUnit 5 e Mockito. |
-
-`Java 21` `Spring Boot 3` `Vue.js` `PostgreSQL` `Spring Batch` `Quartz Scheduler` `JasperReports` `JUnit 5` `Mockito` `APIs RESTful`
-
-**Por que isso conta em Portugal e na UE:** com o pacote ViDA, a fatura eletrônica nas vendas entre empresas de países diferentes da UE passa a ser obrigatória em julho de 2030. Eu já trabalho com fatura eletrônica em escala governamental.
-
-### Também construo
-
-<img src="assets/tipos-de-projeto.svg" width="100%" alt="Também construo. Dashboards: visualização de dados. Web Apps: aplicações Full Stack. APIs: Spring Boot. SPAs: Vue.js.">
-
-### Projetos pessoais
-
-<a href="https://github.com/klaussio/brunow-digital"><img src="assets/brunow-digital-portal.jpg" width="49%" alt="Brunow Digital: página inicial do portal"></a>
-<a href="https://github.com/klaussio/brunow-digital"><img src="assets/brunow-digital-painel.jpg" width="49%" alt="Brunow Digital: painel administrativo"></a>
-
-**[Brunow Digital](https://github.com/klaussio/brunow-digital)** · portal de conteúdo e painel administrativo
-
-Site institucional com portal de notícias, feito do zero em PHP 8, sem framework. Todo o conteúdo vem de um painel administrativo que eu mesmo construí: front controller com URLs amigáveis e 404 de verdade, painel com três níveis de acesso e proteção CSRF, CRUD com editor rico, formulários AJAX, integrações com Google Maps e Google Analytics e métricas próprias de visitas. O código é privado por ser um projeto comercial; no repositório ficam a arquitetura e as 18 telas.
-
-`PHP 8` `MySQL` `PDO` `JavaScript` `Apache` `PHPMailer` `TinyMCE` `Google Maps`
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/klaussio/MoveFlow"><img src="assets/moveflow.jpg" alt="MoveFlow: dashboard com corridas, faturamento dos últimos 7 dias e distribuição por status"></a>
-      <p><b><a href="https://github.com/klaussio/MoveFlow">MoveFlow</a></b><br><sub>Plataforma web · PHP</sub></p>
-      <p>Gestão de mobilidade urbana: corridas, motoristas e passageiros num só painel. Autenticação com bcrypt e proteção CSRF, dashboard em tempo real com Canvas API e cálculo automático de tarifas.</p>
-      <p><code>PHP 8</code> <code>MySQL</code> <code>JavaScript</code> <code>MVC</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/klaussio/dashboard_delivery"><img src="assets/delivery-ops.jpg" alt="Delivery Ops Dashboard: painel de pedidos de delivery"></a>
-      <p><b><a href="https://github.com/klaussio/dashboard_delivery">Delivery Ops Dashboard</a></b><br><sub>Painel SaaS · Vue 3</sub></p>
-      <p>Pedidos de delivery acompanhados quase em tempo real. Gráficos de faturamento, filtros com debounce, scroll infinito, tema claro e escuro, API REST própria, lazy loading e code-splitting.</p>
-      <p><code>Vue 3</code> <code>Pinia</code> <code>Vite</code> <code>Chart.js</code> <code>Node.js</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/klaussio/gestao_loja"><img src="assets/gestao-lojas.jpg" alt="Sistema de Gestão de Lojas: relatório de impostos"></a>
-      <p><b><a href="https://github.com/klaussio/gestao_loja">Gestão de Lojas</a></b><br><sub>Aplicação desktop · Java</sub></p>
-      <p>Gestão de lojas e lojas de departamento, escrita para mostrar orientação a objetos na prática. Interface com abas, cálculo polimórfico de impostos, estoque e metas de vendas.</p>
-      <p><code>Java</code> <code>Java Swing</code> <code>POO</code></p>
-    </td>
-  </tr>
-</table>
-
-## `05` Tech Stack, camada por camada
-
-<img src="assets/stack.svg" width="100%" alt="Tech Stack. Front-end: Vue.js 3, Composition API, Pinia, Vue Router, JavaScript, HTML5, CSS3 e SCSS, Vite, Chart.js. Back-end e APIs: Java 21, Spring Boot 3, Spring Batch, Quartz, JSF, Node.js, PHP 8, APIs RESTful, microsserviços, MVC. Banco de dados: PostgreSQL, MySQL, SQL Server, modelagem de dados, JasperReports. Tools e práticas: Git, JUnit 5, Mockito, testes automatizados, Clean Code, code review, Scrum, documentação técnica. IA: Claude Code, Cursor, GitHub Copilot, ChatGPT, Gemini, APIs de LLM.">
-
-Java com Spring Boot, PostgreSQL e Vue.js 3 são onde tenho mais tempo em produção. O resto completa o sistema.
-
-## `06` Como eu trabalho
-
-1. **Entendo a regra antes do código.** Uma regra de negócio mal entendida vira retrabalho. Confirmo o caso com quem conhece o negócio, e leio a legislação quando ela se aplica, antes de abrir o editor.
-2. **Reviso e peço revisão.** Code review é onde a equipe aprende junto. Conduzo revisões e recebo as minhas com a mesma atenção.
-3. **Testo o que importa.** Testes automatizados nas regras que mexem com dinheiro, e protocolos de teste combinados com o QA.
-4. **Documento para quem vem depois.** Documentação técnica clara, para o próximo desenvolvedor não precisar adivinhar.
-
-**A IA acelera. A revisão continua minha.** Uso Claude Code, Cursor, GitHub Copilot, ChatGPT e Gemini para programar, e integro modelos de IA por API, como OpenAI e Gemini, em automações e funcionalidades. Todo código gerado passa pela minha revisão e por testes antes de chegar à produção.
-
-## `07` Contato
-
-**Vamos conversar.** Mande a vaga ou o projeto com algumas linhas de contexto por [e-mail](mailto:kausinhobrunow@gmail.com), pelo [LinkedIn](https://www.linkedin.com/in/klaussio-brunow-carvalho/) ou pelo [formulário do portfólio](https://klaussio-brunow.vercel.app/#contato).
+<p><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/resumo-m.webp"><img src="assets/painel/resumo.webp" width="100%" alt="01. Em resumo. O essencial em trinta segundos. Em produção desde. 2022. Sistemas reais no ar desde o primeiro dia, ainda no estágio. Cargos na mesma empresa. 3. Estagiário em 2022, júnior em 2023 e full stack em 2025. Municípios. 100+. usam o sistema que eu ajudo a construir, de uma capital estadual a cidades médias. Notas fiscais por mês. 10M+. passam por esse sistema, com regras diferentes em cada município. Aberto a vagas remotas no Brasil e na Europa, em CLT, PJ ou contractor, e a realocação com visto patrocinado. Moro em Viana, no Espírito Santo (UTC-3). Português nativo e inglês intermediário (B1/B2)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/sobre-m.webp"><img src="assets/painel/sobre.webp" width="100%" alt="Viana, Espírito Santo · UTC-3. Idiomas. Português nativo · Inglês intermediário (B1/B2). Formação. Tecnólogo em ADS, FAESA (2026). Na empresa desde. Janeiro de 2022, hoje full stack. 02. Sobre mim. Um desenvolvedor para o sistema inteiro. Sou desenvolvedor full stack e tecnólogo em Análise e Desenvolvimento de Sistemas pela FAESA (2026). Entrei na EL Produções de Software em janeiro de 2022 como estagiário, ainda no ensino médio, e já trabalhava full stack no primeiro dia. Hoje faço parte de um time de 4 desenvolvedores e 1 QA que desenvolve e mantém uma plataforma de NFS-e usada por mais de 100 prefeituras. Ali passo por todas as camadas: modelo dados em PostgreSQL, escrevo regras em Java e Spring Boot, desenho APIs REST, construo telas em Vue.js, faço relatórios e reviso o código do time, porque sistema em produção não perdoa atalho. Especialista na construção de aplicações modernas, escaláveis e performáticas. Atuação completa em Front-end, Back-end e Banco de Dados. Foco em Performance, Escalabilidade e Arquitetura Limpa. Apaixonado por Boas Práticas e Código de Alta Qualidade. Evolução Contínua com Novas Tecnologias."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/especialidades-m.webp"><img src="assets/painel/especialidades.webp" width="100%" alt="03. Especialidades. O que eu entrego, de ponta a ponta. APIs RESTful. Desenvolvimento de APIs escaláveis e seguras. Integração. Comunicação entre sistemas e microsserviços. Banco de Dados. Modelagem e otimização SQL. Interfaces. UI moderna e responsiva. Performance. Otimização e eficiência. Full Stack. Integração completa front + back."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/nfse-m.webp"><img src="assets/painel/nfse.webp" width="100%" alt="04. Projetos em destaque. O que eu já construí. Projeto principal. Plataforma de NFS-e multi-tenant. Sistema de Notas Fiscais Eletrônicas (NFS-e) - WEB. Aplicação completa desenvolvida como Full Stack. Uma plataforma de Nota Fiscal de Serviços Eletrônica usada por mais de 100 municípios, de uma capital estadual a cidades médias, com mais de 10 milhões de notas por mês na mesma base de código. Cada prefeitura tem alíquotas, regras de retenção e exceções próprias, e uma regra errada vira imposto calculado errado. Projeto proprietário, mostrado sem código e sem nomes de clientes. Integração com serviços fiscais. Regras complexas de negócio. Backend com Spring Boot. Frontend com Vue.js. Projeto de alta complexidade e alta responsabilidade. 100+ municípios. Multi-tenant. 1 base de código. Spring Boot · Vue.js · PostgreSQL. 10M+. notas por mês."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/nfse-camadas-m.webp"><img src="assets/painel/nfse-camadas.webp" width="100%" alt="04. Projeto principal · NFS-e. O que eu desenvolvi, camada por camada. L1. Back-end e regras. Regras de ISS, retenção na fonte e substituição tributária em Java e Spring Boot, aplicadas por município na mesma base multi-tenant. APIs REST e integrações para emissão de notas e cálculo de tributos. Migração de Java 8 e Spring Boot 2 para Java 21 e Spring Boot 3. L2. Processamento em lote. Rotina assíncrona com Spring Batch e Quartz Scheduler que exporta mais de 10 mil notas por vez, compactadas num único arquivo, e avisa o usuário quando fica pronto. L3. Banco de dados. Modelagem e otimização de consultas SQL no PostgreSQL. Correção de dados de produção (notas fiscais, guias DAM e declarações) direto na base de cada cliente. L4. Interface e relatórios. Construo as telas da plataforma em Vue.js. Ainda no estágio, entreguei de ponta a ponta o cadastro e a gestão de obras vinculadas às notas, implantado para uma capital estadual. Relatórios de declarações e notas com JasperReports. L5. Qualidade e time. Reviso o código dos outros desenvolvedores, defino protocolos de teste com o QA e escrevo testes com JUnit 5 e Mockito. Java 21. Spring Boot 3. Vue.js. PostgreSQL. Spring Batch. Quartz Scheduler. JasperReports. JUnit 5. Mockito. APIs RESTful. Por que isso conta em Portugal e na UE: com o pacote ViDA, a fatura eletrônica nas vendas entre empresas de países diferentes da UE passa a ser obrigatória em julho de 2030. Eu já trabalho com fatura eletrônica em escala governamental."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/tipos-m.webp"><img src="assets/painel/tipos.webp" width="100%" alt="Também construo. Dashboards. Visualização de dados. Web Apps. Aplicações Full Stack. APIs. Spring Boot. SPAs. Vue.js."></picture></p>
+<p><a href="https://github.com/klaussio/brunow-digital"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/brunow-m.webp"><img src="assets/painel/brunow.webp" width="100%" alt="Projetos pessoais. Destaque. brunow digital · portal. brunow digital · painel. Brunow Digital. · portal de conteúdo e painel administrativo. Site institucional com portal de notícias, feito do zero em PHP 8, sem framework. Todo o conteúdo vem de um painel administrativo que eu mesmo construí: front controller com URLs amigáveis e 404 de verdade, painel com três níveis de acesso e proteção CSRF, CRUD com editor rico, formulários AJAX, integrações com Google Maps e Google Analytics e métricas próprias de visitas. O código é privado por ser um projeto comercial; no repositório ficam a arquitetura e as 18 telas. PHP 8. MySQL. PDO. JavaScript. Apache. PHPMailer. TinyMCE. Google Maps. github.com/klaussio/brunow-digital. Imagens: Brunow Digital: página inicial do portal. Brunow Digital: painel administrativo."></picture></a></p>
+<p><a href="https://github.com/klaussio/MoveFlow"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/moveflow-m.webp"><img src="assets/painel/moveflow.webp" width="100%" alt="moveflow. Projeto pessoal. MoveFlow. Plataforma web · PHP. Gestão de mobilidade urbana: corridas, motoristas e passageiros num só painel. Autenticação com bcrypt e proteção CSRF, dashboard em tempo real com Canvas API e cálculo automático de tarifas. PHP 8. MySQL. JavaScript. MVC. github.com/klaussio/MoveFlow. Imagem: MoveFlow: dashboard com corridas, faturamento dos últimos 7 dias e distribuição por status."></picture></a></p>
+<p><a href="https://github.com/klaussio/dashboard_delivery"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/delivery-m.webp"><img src="assets/painel/delivery.webp" width="100%" alt="delivery ops dashboard. Projeto pessoal. Delivery Ops Dashboard. Painel SaaS · Vue 3. Pedidos de delivery acompanhados quase em tempo real. Gráficos de faturamento, filtros com debounce, scroll infinito, tema claro e escuro, API REST própria, lazy loading e code-splitting. Vue 3. Pinia. Vite. Chart.js. Node.js. github.com/klaussio/dashboard_delivery. Imagem: Delivery Ops Dashboard: painel de pedidos de delivery."></picture></a></p>
+<p><a href="https://github.com/klaussio/gestao_loja"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/gestao-m.webp"><img src="assets/painel/gestao.webp" width="100%" alt="gestão de lojas. Projeto pessoal. Gestão de Lojas. Aplicação desktop · Java. Gestão de lojas e lojas de departamento, escrita para mostrar orientação a objetos na prática. Interface com abas, cálculo polimórfico de impostos, estoque e metas de vendas. Java. Java Swing. POO. github.com/klaussio/gestao_loja. Imagem: Sistema de Gestão de Lojas: relatório de impostos."></picture></a></p>
+<p><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/stack-m.webp"><img src="assets/painel/stack.webp" width="100%" alt="05. Stack. Tech Stack, camada por camada. L1. Front-end. Vue.js 3. Composition API. Pinia. Vue Router. JavaScript ES6+. HTML5. CSS3 / SCSS. Vite. Chart.js. L2. Back-end e APIs. Java 21. Spring Boot 3. Spring Batch. Quartz. JSF. Node.js. PHP 8. APIs RESTful. Microsserviços. MVC. L3. Banco de dados. PostgreSQL. MySQL. SQL Server. Modelagem de dados. JasperReports. L4. Tools e práticas. Git / GitHub. JUnit 5. Mockito. Testes automatizados. Clean Code. Code review. Scrum. Documentação técnica. L5. IA. Claude Code. Cursor. GitHub Copilot. ChatGPT. Gemini. APIs de LLM. Java com Spring Boot, PostgreSQL e Vue.js 3 são onde tenho mais tempo em produção. O resto completa o sistema."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/metodo-m.webp"><img src="assets/painel/metodo.webp" width="100%" alt="06. Método. Como eu trabalho. 01. Entendo a regra antes do código. Uma regra de negócio mal entendida vira retrabalho. Confirmo o caso com quem conhece o negócio, e leio a legislação quando ela se aplica, antes de abrir o editor. 02. Reviso e peço revisão. Code review é onde a equipe aprende junto. Conduzo revisões e recebo as minhas com a mesma atenção. 03. Testo o que importa. Testes automatizados nas regras que mexem com dinheiro, e protocolos de teste combinados com o QA. 04. Documento para quem vem depois. Documentação técnica clara, para o próximo desenvolvedor não precisar adivinhar. A IA acelera. A revisão continua minha. Uso Claude Code, Cursor, GitHub Copilot, ChatGPT e Gemini para programar, e integro modelos de IA por API, como OpenAI e Gemini, em automações e funcionalidades. Todo código gerado passa pela minha revisão e por testes antes de chegar à produção."></picture></p>
+<p><a href="mailto:kausinhobrunow@gmail.com"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/contato-m.webp"><img src="assets/painel/contato.webp" width="100%" alt="07. Contato. Vamos conversar. Mande a vaga ou o projeto com algumas linhas de contexto por e-mail, pelo LinkedIn ou pelo formulário do portfólio. E-mail. kausinhobrunow@gmail.com. LinkedIn. in/klaussio-brunow-carvalho. Formulário do portfólio. klaussio-brunow.vercel.app. GitHub. @klaussio. Instagram. @klaussio.brunow."></picture></a></p>
 
 <p align="center">
+  <a href="mailto:kausinhobrunow@gmail.com"><img src="assets/btn-email.svg" height="42" alt="E-mail: kausinhobrunow@gmail.com"></a>
+  <a href="https://www.linkedin.com/in/klaussio-brunow-carvalho/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn: in/klaussio-brunow-carvalho"></a>
+  <a href="https://klaussio-brunow.vercel.app/#contato"><img src="assets/btn-formulario.svg" height="42" alt="Formulário de contato no portfólio"></a>
   <a href="https://github.com/klaussio"><img src="assets/btn-github.svg" height="42" alt="GitHub: @klaussio"></a>
   <a href="https://instagram.com/klaussio.brunow"><img src="assets/btn-instagram.svg" height="42" alt="Instagram: @klaussio.brunow"></a>
 </p>
 
-## `08` Filosofia
-
-<p align="center"><i>"Código limpo não é um luxo, é uma responsabilidade."</i></p>
-
-<p align="center">Construindo soluções inteligentes todos os dias</p>
+<p><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/painel/filosofia-m.webp"><img src="assets/painel/filosofia.webp" width="100%" alt="08. Filosofia. “Código limpo não é um luxo, é uma responsabilidade.” Construindo soluções inteligentes todos os dias. Klaussio Brunow · desenvolvedor full stack."></picture></p>
