@@ -109,14 +109,16 @@ Hoje faço parte de um time de 4 desenvolvedores e 1 QA que desenvolve e mantém
 
 <table align="center">
 <tr>
-<td align="center" width="260" valign="top"><br><img src="assets/icones/api.svg" width="44" alt=""><br><b>APIs RESTful</b><br><sub>Desenvolvimento de APIs escaláveis e seguras</sub><br><br></td>
-<td align="center" width="260" valign="top"><br><img src="assets/icones/link.svg" width="44" alt=""><br><b>Integração</b><br><sub>Comunicação entre sistemas e microsserviços</sub><br><br></td>
-<td align="center" width="260" valign="top"><br><img src="assets/icones/db.svg" width="44" alt=""><br><b>Banco de Dados</b><br><sub>Modelagem e otimização SQL</sub><br><br></td>
+<td align="center" width="300" valign="top"><br><img src="assets/icones/api.svg" width="44" alt=""><br><b>APIs RESTful</b><br>Desenvolvimento de APIs escaláveis e seguras<br><br></td>
+<td align="center" width="300" valign="top"><br><img src="assets/icones/db.svg" width="44" alt=""><br><b>Banco de Dados</b><br>Modelagem e otimização SQL<br><br></td>
 </tr>
 <tr>
-<td align="center" width="260" valign="top"><br><img src="assets/icones/ui.svg" width="44" alt=""><br><b>Interfaces</b><br><sub>UI moderna e responsiva</sub><br><br></td>
-<td align="center" width="260" valign="top"><br><img src="assets/icones/gauge.svg" width="44" alt=""><br><b>Performance</b><br><sub>Otimização e eficiência</sub><br><br></td>
-<td align="center" width="260" valign="top"><br><img src="assets/icones/layers.svg" width="44" alt=""><br><b>Full Stack</b><br><sub>Integração completa front + back</sub><br><br></td>
+<td align="center" width="300" valign="top"><br><img src="assets/icones/link.svg" width="44" alt=""><br><b>Integração</b><br>Comunicação entre sistemas e microsserviços<br><br></td>
+<td align="center" width="300" valign="top"><br><img src="assets/icones/ui.svg" width="44" alt=""><br><b>Interfaces</b><br>UI moderna e responsiva<br><br></td>
+</tr>
+<tr>
+<td align="center" width="300" valign="top"><br><img src="assets/icones/layers.svg" width="44" alt=""><br><b>Full Stack</b><br>Integração completa front + back<br><br></td>
+<td align="center" width="300" valign="top"><br><img src="assets/icones/gauge.svg" width="44" alt=""><br><b>Performance</b><br>Otimização e eficiência<br><br></td>
 </tr>
 </table>
 
@@ -166,10 +168,12 @@ Uma plataforma de Nota Fiscal de Serviços Eletrônica usada por mais de 100 mun
 
 <table align="center">
 <tr>
-<td align="center" width="180"><br><img src="assets/icones/chart.svg" width="40" alt=""><br><b>Dashboards</b><br>Visualização de dados<br><br></td>
-<td align="center" width="180"><br><img src="assets/icones/globe.svg" width="40" alt=""><br><b>Web Apps</b><br>Aplicações Full Stack<br><br></td>
-<td align="center" width="180"><br><img src="assets/icones/api.svg" width="40" alt=""><br><b>APIs</b><br>Spring Boot<br><br></td>
-<td align="center" width="180"><br><img src="assets/icones/bolt.svg" width="40" alt=""><br><b>SPAs</b><br>Vue.js<br><br></td>
+<td align="center" width="300"><br><img src="assets/icones/chart.svg" width="40" alt=""><br><b>Dashboards</b><br>Visualização de dados<br><br></td>
+<td align="center" width="300"><br><img src="assets/icones/globe.svg" width="40" alt=""><br><b>Web Apps</b><br>Aplicações Full Stack<br><br></td>
+</tr>
+<tr>
+<td align="center" width="300"><br><img src="assets/icones/api.svg" width="40" alt=""><br><b>APIs</b><br>Spring Boot<br><br></td>
+<td align="center" width="300"><br><img src="assets/icones/bolt.svg" width="40" alt=""><br><b>SPAs</b><br>Vue.js<br><br></td>
 </tr>
 </table>
 
