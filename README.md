@@ -69,7 +69,9 @@ I also build **dashboards** (data visualisation), **web apps** (full stack appli
 
 ### Personal projects
 
-- **[Brunow Digital](https://github.com/klaussio/brunow-digital):** a company website with a news portal, built from scratch in PHP 8 with no framework, and an admin panel I built myself. The code is private because it is a commercial project.
+- **[Brunow Digital](https://github.com/klaussio/brunow-digital):** my company's website, with an article portal and a digital products area, built from scratch in PHP 8 with no framework, and an admin panel I built myself. The code is private because it is a commercial project.
+- **[Taj Home Resort](https://github.com/klaussio/taj-home-resort-showcase):** a concept website for a residential resort with two towers, where visitors pick a floor and step into the flats in 3D, right in the browser. TypeScript, Three.js, GSAP and a Vercel function, built in pair with Claude Code. [Live demo](https://taj-home-resort-five.vercel.app); the code is private.
+- **[VKS Academia](https://github.com/klaussio/vks-academia-showcase):** an immersive gym website with a WebGL LED background, a plan simulator and a live timetable. Vue 3, TypeScript, GSAP and 68 tests with Vitest; the hero videos were generated with AI from real photos. [Live site](https://vksacademia.vercel.app); the code is private.
 - **[MoveFlow](https://github.com/klaussio/MoveFlow):** urban mobility management with rides, drivers and passengers in one panel. PHP 8, MySQL, JavaScript, MVC.
 - **[Delivery Ops Dashboard](https://github.com/klaussio/dashboard_delivery):** admin dashboard to track delivery orders in near real time. Vue 3, Pinia, Vite, Chart.js, Node.js.
 - **[Store Management System](https://github.com/klaussio/gestao_loja):** a desktop app that shows object-oriented programming in practice. Java and Swing.
@@ -179,10 +181,21 @@ Uma plataforma de Nota Fiscal de Serviços Eletrônica usada por mais de 100 mun
 
 ### Projetos pessoais
 
-<table>
-<tr>
-<td width="52" align="center" valign="top"><br><a href="https://github.com/klaussio/brunow-digital"><img src="assets/icones/portal.svg" width="52" alt=""></a></td>
-<td valign="top"><br><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/marcadores/destaque-escuro.svg"><img src="assets/marcadores/destaque-claro.svg" height="24" alt="Destaque"></picture><br><b><a href="https://github.com/klaussio/brunow-digital">Brunow Digital</a></b> · portal de conteúdo e painel administrativo<br><br>Site institucional com portal de notícias, feito do zero em PHP 8, sem framework. Todo o conteúdo vem de um painel administrativo que eu mesmo construí: front controller com URLs amigáveis e 404 de verdade, painel com três níveis de acesso e proteção CSRF, CRUD com editor rico, formulários AJAX, integrações com Google Maps e Google Analytics e métricas próprias de visitas. O código é privado por ser um projeto comercial; no repositório ficam a arquitetura e as 18 telas.<br><br>
+<p align="center"><a href="https://brunowdigital.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/vitrines/bd-escuro.webp"><img src="assets/vitrines/bd-claro.webp" width="100%" alt="Brunow Digital no computador e no celular"></picture></a></p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/marcadores/destaque-escuro.svg"><img src="assets/marcadores/destaque-claro.svg" height="24" alt="Destaque"></picture></p>
+
+#### Brunow Digital
+
+<sub>PORTAL DE CONTEÚDO, PRODUTOS DIGITAIS E PAINEL · PHP 8</sub>
+
+Site da minha empresa, com portal de artigos e área de produtos digitais, feito do zero em PHP 8, sem framework. Todo o conteúdo vem de um painel administrativo que eu mesmo construí.
+
+**O que construí:** front controller com URLs amigáveis e 404 de verdade, painel com três níveis de acesso e proteção CSRF, CRUD com editor rico, páginas de venda ligadas a um checkout externo com funil pós-compra, formulários AJAX, integrações com Google Maps e Google Analytics e métricas próprias de visitas.
+
+> O código é privado por ser um projeto comercial; no repositório ficam a arquitetura e as telas.
+
+<p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/php-8-escuro.svg"><img src="assets/etiquetas/php-8-claro.svg" height="30" alt="PHP 8"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/mysql-escuro.svg"><img src="assets/etiquetas/mysql-claro.svg" height="30" alt="MySQL"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/pdo-escuro.svg"><img src="assets/etiquetas/pdo-claro.svg" height="30" alt="PDO"></picture>
@@ -191,8 +204,78 @@ Uma plataforma de Nota Fiscal de Serviços Eletrônica usada por mais de 100 mun
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/phpmailer-escuro.svg"><img src="assets/etiquetas/phpmailer-claro.svg" height="30" alt="PHPMailer"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/tinymce-escuro.svg"><img src="assets/etiquetas/tinymce-claro.svg" height="30" alt="TinyMCE"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/google-maps-escuro.svg"><img src="assets/etiquetas/google-maps-claro.svg" height="30" alt="Google Maps"></picture>
-<br><br></td>
-</tr>
+</p>
+
+**[Abrir o site →](https://brunowdigital.com)** · **[Vitrine no GitHub →](https://github.com/klaussio/brunow-digital)**
+
+<br>
+
+<p align="center"><a href="https://taj-home-resort-five.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/vitrines/taj-escuro.webp"><img src="assets/vitrines/taj-claro.webp" width="100%" alt="Taj Home Resort: as torres em 3D no computador e a planta 3D no celular"></picture></a></p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/marcadores/destaque-escuro.svg"><img src="assets/marcadores/destaque-claro.svg" height="24" alt="Destaque"></picture></p>
+
+#### Taj Home Resort
+
+<sub>PROPOSTA CONCEITUAL · 3D NO NAVEGADOR · TYPESCRIPT</sub>
+
+Proposta conceitual de site para um resort residencial com duas torres. Quem visita escolhe a torre e o andar em 3D, entra no apartamento e vê a planta montada em 3D, direto no navegador.
+
+**O que construí:** explorador 3D das torres em Three.js, um pipeline próprio que transforma as plantas oficiais em apartamentos 3D (paredes detectadas na imagem e escala pelas áreas oficiais), animações com GSAP e Lenis, vídeo em HEVC ou H.264 escolhido pela Media Capabilities API, uma função na Vercel que valida o contato e o envia ao CRM com chave de idempotência, três modos de publicação por variável de ambiente e testes de ponta a ponta com Playwright.
+
+**IA no fluxo:** desenvolvido em par com o Claude Code, a partir de uma especificação do projeto e de skills de GSAP e de front-end. Eu defino a arquitetura, reviso e testo cada entrega; a IA acelera a implementação.
+
+> Proposta conceitual: não é o site oficial do empreendimento, e as fotos e o vídeo são do material oficial de divulgação. O código é privado; na vitrine ficam a arquitetura e as telas.
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/typescript-escuro.svg"><img src="assets/etiquetas/typescript-claro.svg" height="30" alt="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/vite-escuro.svg"><img src="assets/etiquetas/vite-claro.svg" height="30" alt="Vite"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/three-js-escuro.svg"><img src="assets/etiquetas/three-js-claro.svg" height="30" alt="Three.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/gsap-escuro.svg"><img src="assets/etiquetas/gsap-claro.svg" height="30" alt="GSAP"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/lenis-escuro.svg"><img src="assets/etiquetas/lenis-claro.svg" height="30" alt="Lenis"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/vercel-functions-escuro.svg"><img src="assets/etiquetas/vercel-functions-claro.svg" height="30" alt="Vercel Functions"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/playwright-escuro.svg"><img src="assets/etiquetas/playwright-claro.svg" height="30" alt="Playwright"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/claude-code-escuro.svg"><img src="assets/etiquetas/claude-code-claro.svg" height="30" alt="Claude Code"></picture>
+</p>
+
+**[Abrir a demonstração →](https://taj-home-resort-five.vercel.app)** · **[Vitrine no GitHub →](https://github.com/klaussio/taj-home-resort-showcase)**
+
+<br>
+
+<p align="center"><a href="https://vksacademia.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/vitrines/vks-escuro.webp"><img src="assets/vitrines/vks-claro.webp" width="100%" alt="VKS Academia: o topo com vídeo no computador e a moldura de halter no celular"></picture></a></p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/marcadores/destaque-escuro.svg"><img src="assets/marcadores/destaque-claro.svg" height="24" alt="Destaque"></picture></p>
+
+#### VKS Academia
+
+<sub>SITE IMERSIVO E SIMULADOR DE PLANOS · VUE 3</sub>
+
+Site imersivo de uma academia de musculação e aulas coletivas: abertura com as portas de vidro, fundo de LED em WebGL que reage à rolagem e ao mouse, simulador de planos e grade de horários ao vivo.
+
+**O que construí:** componentes em Vue 3 com TypeScript, o teto de LED da academia em WebGL com pulsos de luz que trocam de cor a cada seção, molduras em forma de halter, kettlebell e anilha que a rolagem atravessa, explorador dos andares, um simulador que calcula entrada, média mensal e economia e manda o plano pronto pelo WhatsApp, a grade da semana derivada das turmas (preço e horário nunca divergem), 68 testes com Vitest, acessibilidade conferida com axe e CI no GitHub Actions.
+
+**IA no fluxo:** os vídeos do topo foram gerados com IA a partir de fotos reais da academia, e o projeto tem skill própria para o Claude Code e regras para o GitHub Copilot (chat, agente e revisão de PR).
+
+> Código privado. Na vitrine ficam a arquitetura e as telas.
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/vue-3-escuro.svg"><img src="assets/etiquetas/vue-3-claro.svg" height="30" alt="Vue 3"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/typescript-escuro.svg"><img src="assets/etiquetas/typescript-claro.svg" height="30" alt="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/vite-escuro.svg"><img src="assets/etiquetas/vite-claro.svg" height="30" alt="Vite"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/webgl-escuro.svg"><img src="assets/etiquetas/webgl-claro.svg" height="30" alt="WebGL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/gsap-escuro.svg"><img src="assets/etiquetas/gsap-claro.svg" height="30" alt="GSAP"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/vitest-escuro.svg"><img src="assets/etiquetas/vitest-claro.svg" height="30" alt="Vitest"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/playwright-escuro.svg"><img src="assets/etiquetas/playwright-claro.svg" height="30" alt="Playwright"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/claude-code-escuro.svg"><img src="assets/etiquetas/claude-code-claro.svg" height="30" alt="Claude Code"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/github-copilot-escuro.svg"><img src="assets/etiquetas/github-copilot-claro.svg" height="30" alt="GitHub Copilot"></picture>
+</p>
+
+**[Abrir o site →](https://vksacademia.vercel.app)** · **[Vitrine no GitHub →](https://github.com/klaussio/vks-academia-showcase)**
+
+<br>
+
+#### Mais projetos
+
+<table>
 <tr>
 <td width="52" align="center" valign="top"><br><a href="https://github.com/klaussio/MoveFlow"><img src="assets/icones/rota.svg" width="52" alt=""></a></td>
 <td valign="top"><br><b><a href="https://github.com/klaussio/MoveFlow">MoveFlow</a></b> · Plataforma web · PHP<br><br>Gestão de mobilidade urbana: corridas, motoristas e passageiros num só painel. Autenticação com bcrypt e proteção CSRF, dashboard em tempo real com Canvas API e cálculo automático de tarifas.<br><br>
