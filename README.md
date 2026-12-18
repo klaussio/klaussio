@@ -70,6 +70,7 @@ I also build **dashboards** (data visualisation), **web apps** (full stack appli
 ### Personal projects
 
 - **[Brunow Digital](https://github.com/klaussio/brunow-digital):** my company's website, with an article portal and a digital products area, built from scratch in PHP 8 with no framework, and an admin panel I built myself. The code is private because it is a commercial project.
+- **[Radar de Ofertas](https://github.com/klaussio/radar-de-ofertas-showcase):** my own offer-hunting tool: an agent that finds what is scaling in ad libraries, scores each offer from 0 to 100 and matches it with each market's calendar, with a secure web dashboard (Python standard library on Vercel, password plus authenticator code, hand-drawn SVG charts). Built in pair with Claude Code; private tool and private code.
 - **[Taj Home Resort](https://github.com/klaussio/taj-home-resort-showcase):** a concept website for a residential resort with two towers, where visitors pick a floor and step into the flats in 3D, right in the browser. TypeScript, Three.js, GSAP and a Vercel function, built in pair with Claude Code. [Live demo](https://taj-home-resort-five.vercel.app); the code is private.
 - **[VKS Academia](https://github.com/klaussio/vks-academia-showcase):** an immersive gym website with a WebGL LED background, a plan simulator and a live timetable. Vue 3, TypeScript, GSAP and 68 tests with Vitest; the hero videos were generated with AI from real photos. [Live site](https://vksacademia.vercel.app); the code is private.
 - **[MoveFlow](https://github.com/klaussio/MoveFlow):** urban mobility management with rides, drivers and passengers in one panel. PHP 8, MySQL, JavaScript, MVC.
@@ -207,6 +208,37 @@ Site da minha empresa, com portal de artigos e área de produtos digitais, feito
 </p>
 
 **[Abrir o site →](https://brunowdigital.com)** · **[Vitrine no GitHub →](https://github.com/klaussio/brunow-digital)**
+
+<br>
+
+<p align="center"><a href="https://github.com/klaussio/radar-de-ofertas-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/vitrines/radar-escuro.webp"><img src="assets/vitrines/radar-claro.webp" width="100%" alt="Radar de Ofertas: os gráficos de uma busca no computador e o início do painel no celular"></picture></a></p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/marcadores/destaque-escuro.svg"><img src="assets/marcadores/destaque-claro.svg" height="24" alt="Destaque"></picture></p>
+
+#### Radar de Ofertas
+
+<sub>AGENTE DE OFERTAS COM PAINEL WEB SEGURO · PYTHON</sub>
+
+Ferramenta de uso próprio para criar ofertas: um agente que encontra o que está escalando na biblioteca de anúncios, dá uma nota de 0 a 100 para cada oferta e cruza com o calendário de cada mercado. Tem dois perfis separados: e-commerce com pagamento na entrega na Europa, e infoprodutos no Brasil com SaaS que estão vendendo.
+
+**O que construí:** coleta pela Meta Ad Library API, pelo ScrapeCreators e por exportações do PiPiAds, nota por sinais de escala com filtros e pesos em JSON por perfil, 37 datas sazonais com a janela de teste de cada uma, calculadoras de ponto de equilíbrio, raio-x de páginas de oferta e integração com a Utmify. O painel é um app WSGI só com a biblioteca padrão do Python numa função da Vercel, com login por senha e código do app autenticador, CSP rígida e 29 testes, e gráficos desenhados à mão em SVG, sem biblioteca, que filtram a tabela com um clique.
+
+**IA no fluxo:** desenvolvido em par com o Claude Code, que também roda o próprio agente: são três agentes (um caçador para cada perfil e um modelador de ofertas), comandos como /radar e /sazonal e skills de filtragem, modelagem e quiz.
+
+> Ferramenta privada de uso próprio, atrás de login em duas etapas. O código é privado; na vitrine ficam a arquitetura e as telas, com dados de demonstração.
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/python-escuro.svg"><img src="assets/etiquetas/python-claro.svg" height="30" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/wsgi-escuro.svg"><img src="assets/etiquetas/wsgi-claro.svg" height="30" alt="WSGI"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/javascript-escuro.svg"><img src="assets/etiquetas/javascript-claro.svg" height="30" alt="JavaScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/svg-escuro.svg"><img src="assets/etiquetas/svg-claro.svg" height="30" alt="SVG"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/canvas-escuro.svg"><img src="assets/etiquetas/canvas-claro.svg" height="30" alt="Canvas"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/vercel-functions-escuro.svg"><img src="assets/etiquetas/vercel-functions-claro.svg" height="30" alt="Vercel Functions"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/meta-ad-library-escuro.svg"><img src="assets/etiquetas/meta-ad-library-claro.svg" height="30" alt="Meta Ad Library"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaussio/klaussio/main/assets/etiquetas/claude-code-escuro.svg"><img src="assets/etiquetas/claude-code-claro.svg" height="30" alt="Claude Code"></picture>
+</p>
+
+**[Vitrine no GitHub →](https://github.com/klaussio/radar-de-ofertas-showcase)**
 
 <br>
 
